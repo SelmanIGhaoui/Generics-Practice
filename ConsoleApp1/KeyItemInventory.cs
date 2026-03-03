@@ -1,0 +1,4 @@
+class KeyItemInventory : Inventory<KeyItem>
+{
+    
+}
